@@ -1604,6 +1604,35 @@ Pokemon Crystal:
     - Name
     - Goal
     - Johto Only
+    - Randomize Starting Town
+    - Randomize Entrances
+    - Coupled Entrances
+    - Dexsanity
+    - Johto Trainersanity
+    - Kanto Trainersanity
+    - Rematchsanity
+    - Battle Tower Sanity
+    - Shopsanity
+    - Momsanity
+    - Grasssanity
+    - Randomize Hidden Items
+    - Require Itemfinder
+    - Randomize Berry Trees
+    - Randomize Pokegear
+    - Randomize Pokedex
+    - Randomize Pokemon Requests
+    - Randomize Fly Unlocks
+    - Randomize Bug Catching Contest
+    - Randomize Phone Call Items
+    - Randomize Lucky Number Show
+    - Progressive Rods
+    - Local Items
+    - Item Pool Fill
+    - Add Missing Useful Items
+    - Dark Areas
+    - Require Flash
+    - Flooded Mine
+    - Route 23 Restored
     - Elite Four Requirement
     - Elite Four Count
     - Red Requirement
@@ -1615,13 +1644,7 @@ Pokemon Crystal:
     - Route 44 Access Requirement
     - Route 44 Access Count
     - Magnet Train Access
-    - Randomize Starting Town
-    - Randomize Hidden Items
-    - Require Itemfinder
-    - Item Pool Fill
-    - Add Missing Useful Items
     - Route 32 Access Condition
-    - Dark Areas
     - Red Gyarados Access
     - Route 2 Access
     - Route 3 Access
@@ -1635,43 +1658,57 @@ Pokemon Crystal:
     - Route 30 Battle
     - South Kanto Access
     - South Kanto Condition
-    - Johto Trainersanity
-    - Kanto Trainersanity
-    - Randomize Wilds
-    - Dexsanity
-    - Shopsanity
-    - Randomize Berry Trees
-    - Randomize Pokedex
-    - Randomize Pokemon Requests
-    - Randomize Fly Unlocks
-    - Randomize Bug Catching Contest
-    - Randomize Starters
-    - Encounter Grouping
-    - Randomize Static Pokemon
-    - Level Scaling
-    - Randomize Trades
-    - Randomize Trainer Parties
-    - Randomize Learnsets
-    - Physical/Special Split
-    - Randomize TM Moves
-    - HM Compatibility
-    - Randomize Base Stats
-    - Randomize Types
-    - Randomize Music
-    - Early Fly
-    - Require Flash
-    - HM Badge Requirements
+    - Vanilla Event Chains
     - Remove Ilex Forest Cut Tree
     - Saffron Gatehouse Tea
     - East - West Underground
     - Undergrounds Require Power
+    - Lock Kanto Gyms
+    - Randomize Starters
+    - Randomize Wilds
+    - Wild Match Mode
+    - Time of Day Encounters
+    - Encounter Grouping
+    - Randomize Static Pokemon
+    - Randomize Base Stats
+    - Randomize Types
+    - Randomize Type Chart
+    - Randomize Evolution
+    - Randomize Breeding
+    - Randomize Trades
+    - Randomize Trainer Parties
+    - Level Scaling
+    - Level Curve
+    - Randomize Learnsets
+    - Move Learnset Type Bias
+    - Metronome Only
+    - Randomize Moves
+    - Physical/Special Split
+    - Modernise Moves
+    - Modernise Moves Type
+    - Randomize TM Moves
+    - TM Same Type Compatibility
+    - TM Other Type Compatibility
+    - HM Same Type Compatibility
+    - HM Other Type Compatibility
+    - HM Badge Requirements
+    - Field Moves Always Usable
+    - Free Fly Location
+    - Early Fly
     - All Pokemon Seen
+    - Wild Encounter Methods Required
+    - Static Pokemon Required
+    - Trades Required
+    - Evolution Methods Required
+    - Breeding Method Required
+    - Starting Money
+    - Randomize Item Values
+    - Shopsanity Prices
     - Filler Trap Percentage
     - Enable Mischief
-    - Grasssanity
+    - Randomize Music
+    - Modify Palettes
     - Trainer Palette
-    - Progressive Rods
-    - Local Items
 Pokemon Emerald:
     - Pokemon Emerald
     - Locations
