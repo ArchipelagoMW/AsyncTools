@@ -25,28 +25,28 @@ Stardew Valley:
   farm_type: random
   starting_money: random-range-1000-25000
   profit_margin:
-    normal: 30
+    normal: 25
     double: 40
-    triple: 20
+    triple: 25
     quadruple: 10
   bundle_randomization:
     vanilla: 10
-    thematic: 25
-    remixed: 30
-    remixed_anywhere: 20
-    shuffled: 15
+    thematic: 30
+    remixed: 40
+    remixed_anywhere: 10
+    shuffled: 10
   bundle_price: # Override in trigger
     minimum: 5
-    very_cheap: 15
+    very_cheap: 20
     cheap: 50
-    normal: 25
+    normal: 20
     expensive: 5
   bundle_per_room: # Override in trigger
-    two_fewer: 15
-    one_fewer: 15
+    two_fewer: 20
+    one_fewer: 25
     normal: 30
-    one_extra: 20
-    two_extra: 10
+    one_extra: 10
+    two_extra: 5
     three_extra: 5
     four_extra: 5
   entrance_randomization: # Override in trigger
@@ -60,24 +60,27 @@ Stardew Valley:
     randomized_not_winter: 40
     progressive: 20
   cropsanity: # Override in trigger
-    enabled: 75
-    disabled: 25
+    enabled: 85
+    disabled: 15
   backpack_progression: early_progressive
-  backpack_size: random
+  backpack_size:
+    4: 30
+    6: 40
+    12: 30
   tool_progression:
-    progressive_very_cheap: 30
-    progressive_cheap: 40
-    progressive: 30
-  elevator_progression:
-    progressive: 50
-    progressive_from_previous_floor: 50
-  skill_progression:
-    progressive: 50
-    progressive_with_masteries: 50
-  building_progression:
     progressive_very_cheap: 40
-    progressive_cheap: 40
+    progressive_cheap: 50
     progressive: 20
+  elevator_progression:
+    progressive: 60
+    progressive_from_previous_floor: 40
+  skill_progression:
+    progressive: 60
+    progressive_with_masteries: 40
+  building_progression:
+    progressive_very_cheap: 45
+    progressive_cheap: 45
+    progressive: 10
   festival_locations: # Override in trigger
     disabled: 30
     easy: 40
@@ -92,8 +95,11 @@ Stardew Valley:
     board: 10
     board_qi: 10
   quest_locations:
-    random-range-1-21: 75
+    -1: 20
     0: 25
+    7: 25
+    14: 20
+    21: 10
   fishsanity: # Override in trigger
     none: 10
     exclude_legendaries: 15
@@ -106,12 +112,10 @@ Stardew Valley:
     randomized: 25
     all: 15
   monstersanity: # Override in trigger
-    one_per_category: 25
-    one_per_monster: 25
+    one_per_category: 35
+    one_per_monster: 35
     very_short_goals: 20
-    short_goals: 20
-    progressive_goals: 5
-    split_goals: 5
+    short_goals: 10
   shipsanity: # Override in trigger
     none: 60
     crops: 14
@@ -145,17 +149,16 @@ Stardew Valley:
     all: 5
   moviesanity:
     none: 30
-    one: 50
+    one: 55
     all_movies: 15
-    all_movies_loved: 5
   # start_without: Each option adds its item when rolled true.
   start_without: []
   start_without_backpack:
-    'false': 70
-    'true': 30
+    'false': 100
+    'true': 0
   start_without_tools:
-    'false': 70
-    'true': 30
+    'false': 80
+    'true': 20
   start_without_landslide:
     'false': 80
     'true': 20
@@ -184,6 +187,9 @@ Stardew Valley:
     'true': 20
   # secretsanity: Fishing, Secret Notes, 20% each. TODO: Add easy secrets once the secret names are clearer.
   secretsanity: []
+  secretsanity_easy:
+    'false': 80
+    'true': 20
   secretsanity_fishing:
     'false': 80
     'true': 20
@@ -193,8 +199,8 @@ Stardew Valley:
   # hatsanity: Only Easy, may consider normal in the future?
   hatsanity: []
   hatsanity_easy:
-    'false': 70
-    'true': 30
+    'false': 90
+    'true': 10
   walnutsanity: ["Puzzles", "Bushes", "Repeatables", "Dig Spots"] # If Ginger Island rolls excluded, this will automatically disable itself.
   movement_buff_number: random-range-4-8
   enabled_filler_buffs: ["Luck", "Damage", "Defense", "Immunity", "Health", "Energy", "Bite Rate", "Fish Trap", "Fishing Bar Size"]
@@ -207,30 +213,17 @@ Stardew Valley:
     easy: 35
     medium: 25
     hard: 10
-  trap_distribution: # This makes unfavourable traps less frequent, like traps that can ruin a player's storage system, and increases the chances of other traps to account for this. As I understand it, there may be a bug that causes unlisted traps to never exist, so this setting ends up being bloated to account for a manual fail-safe.
+  trap_distribution: # This makes unfavourable traps less frequent, like traps that can ruin a player's storage system, and increases the chances of other traps to account for this.
     Babies Trap: 300
     Bark Trap: 200
-    Benjamin Budton Trap: 100
     Bomb Trap: 50
-    Burnt Trap: 100
-    Darkness Trap: 100
-    Debris Trap: 100
-    Drought Trap: 100
-    Frozen Trap: 100
     Inflation Trap: 50
-    Jinxed Trap: 100
     Meow Trap: 200
-    Monsters Trap: 100
-    Nauseated Trap: 100
     Nudge Trap: 50
     Pariah Trap: 50
     Random Teleport Trap: 200
     Shuffle Trap: 10
-    Slimed Trap: 100
-    Taxes Trap: 100
-    The Crows Trap: 100
     Time Flies Trap: 200
-    Weakness Trap: 100
   multiple_day_sleep_enabled: 'true'
   multiple_day_sleep_cost: 0
   experience_multiplier:
@@ -239,8 +232,8 @@ Stardew Valley:
     quadruple: 25
   friendship_multiplier: # Override in trigger
     double: 25
-    triple: 50
-    quadruple: 25
+    triple: 25
+    quadruple: 50
   debris_multiplier:
     vanilla: 25
     half: 50
@@ -258,22 +251,21 @@ Stardew Valley:
       options:
         Stardew Valley:
           bundle_price: # Move minimal odds to very_expensive odds
-            very_cheap: 15
-            cheap: 50
+            very_cheap: 20
+            cheap: 30
             normal: 25
-            expensive: 5
-            very_expensive: 5
+            expensive: 15
+            very_expensive: 10
           bundle_per_room:
-            two_fewer: 5
-            one_fewer: 15
+            one_fewer: 25
             normal: 25
-            one_extra: 25
+            one_extra: 20
             two_extra: 15
             three_extra: 10
             four_extra: 5
           start_without_community_center:
-            'false': 70
-            'true': 30
+            'false': 100
+            'true': 0
           cropsanity: enabled
     - option_category: Stardew Valley
       option_name: goal
@@ -337,8 +329,8 @@ Stardew Valley:
       options:
         Stardew Valley: # Remove one_per_category odds, and bumped everything else by +5
           monstersanity:
-            one_per_monster: 30
-            very_short_goals: 25
+            one_per_monster: 25
+            very_short_goals: 30
             short_goals: 25
             progressive_goals: 10
             split_goals: 10
@@ -362,6 +354,9 @@ Stardew Valley:
             exclude_legendaries: 20
             exclude_hard_fish: 50
             only_easy_fish: 20
+          secretsanity_easy: # Master Cannoli Stardrop
+            'false': 100
+            'true': 00
           local_items: Stardrop
     - option_category: Stardew Valley
       option_name: goal
@@ -496,6 +491,12 @@ Stardew Valley:
           +eatsanity: ["Poisonous"]
     # Secretsanity
     - option_category: Stardew Valley
+      option_name: secretsanity_easy
+      option_result: 'true'
+      options:
+        Stardew Valley:
+          +secretsanity: ["Easy"]
+    - option_category: Stardew Valley
       option_name: secretsanity_fishing
       option_result: 'true'
       options:
@@ -507,15 +508,6 @@ Stardew Valley:
       options:
         Stardew Valley:
           +secretsanity: ["Secret Notes"]
-    # Friendsanity 2 = at most 200% multiplier
-    - option_category: Stardew Valley
-      option_name: friendsanity_heart_size
-      option_result: 2
-      options:
-        Stardew Valley:
-          friendship_multiplier:
-            150: 50
-            200: 50
     # Hatsanity — Easy only
     - option_category: Stardew Valley
       option_name: hatsanity_easy
