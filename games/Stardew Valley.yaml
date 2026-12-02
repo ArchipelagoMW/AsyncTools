@@ -185,7 +185,7 @@ Stardew Valley:
   eatsanity_poisonous:
     'false': 80
     'true': 20
-  # secretsanity: Fishing, Secret Notes, 20% each. TODO: Add easy secrets once the secret names are clearer.
+  # secretsanity: Fishing, Secret Notes, 20% each.
   secretsanity: []
   secretsanity_easy:
     'false': 80
@@ -329,9 +329,8 @@ Stardew Valley:
       options:
         Stardew Valley: # Remove one_per_category odds, and bumped everything else by +5
           monstersanity:
-            one_per_monster: 25
-            very_short_goals: 30
-            short_goals: 25
+            very_short_goals: 40
+            short_goals: 40
             progressive_goals: 10
             split_goals: 10
     - option_category: Stardew Valley
@@ -355,8 +354,8 @@ Stardew Valley:
             exclude_hard_fish: 50
             only_easy_fish: 20
           secretsanity_easy: # Master Cannoli Stardrop
-            'false': 100
-            'true': 00
+            'false': 0
+            'true': 100
           local_items: Stardrop
     - option_category: Stardew Valley
       option_name: goal
