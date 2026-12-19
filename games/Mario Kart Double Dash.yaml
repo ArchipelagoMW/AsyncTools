@@ -40,6 +40,9 @@ Mario Kart Double Dash:
   all_cup_tour_length:
     random-range-5-16: 50 
 
+  faster_50cc_100cc:
+    'true': 50
+
   mirror_200cc:
     'false': 50
     'true': 30
